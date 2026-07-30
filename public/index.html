@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full-Stack Portfolio | Node.js, Express & MongoDB</title>
+    <meta name="description" content="A full-stack portfolio application integrating HTML/CSS/JS frontend, Node.js/Express backend, and MongoDB database.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">Portfolio<span>.dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#add-project">Add Project</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">🚀 Full-Stack Web Application</div>
+                <h1>Crafting Seamless <span class="highlight">Full-Stack</span> Web Experiences</h1>
+                <p class="subtitle">Integrated with Frontend (HTML, CSS, JS), Backend (Node.js & Express), and Database (MongoDB).</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                    <a href="#add-project" class="btn btn-secondary">Add New Project</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About This Project</h2>
+            <div class="about-card">
+                <p>This web application demonstrates complete end-to-end integration of modern web technologies. Project data is dynamically fetched from a RESTful API backend, persisted in a database (MongoDB / Mongoose), and rendered through a modern responsive UI.</p>
+                <div class="stack-grid">
+                    <div class="stack-item">
+                        <span class="stack-icon">🎨</span>
+                        <h4>Frontend</h4>
+                        <p>HTML5, CSS3, JavaScript (DOM Manipulation, Async Fetch API)</p>
+                    </div>
+                    <div class="stack-item">
+                        <span class="stack-icon">⚙️</span>
+                        <h4>Backend</h4>
+                        <p>Node.js & Express.js REST API Architecture</p>
+                    </div>
+                    <div class="stack-item">
+                        <span class="stack-icon">🗄️</span>
+                        <h4>Database</h4>
+                        <p>MongoDB / Mongoose ODM (Object Data Modeling)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div id="projects-grid" class="projects-grid">
+                <div class="loading-spinner">Loading projects from backend API...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add Project Section -->
+    <section id="add-project" class="section">
+        <div class="container">
+            <h2 class="section-title">Add Project to Database</h2>
+            <p class="section-subtitle">Test full-stack database write capabilities by adding a project to MongoDB dynamically.</p>
+            
+            <div class="form-wrapper">
+                <form id="add-project-form" class="project-form">
+                    <div class="form-group">
+                        <label for="title">Project Title *</label>
+                        <input type="text" id="title" name="title" placeholder="e.g., AI Code Assistant" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Description *</label>
+                        <textarea id="description" name="description" placeholder="Brief project summary..." rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="imageUrl">Image URL</label>
+                        <input type="url" id="imageUrl" name="imageUrl" placeholder="https://images.unsplash.com/...">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="link">Project / GitHub Link</label>
+                        <input type="url" id="link" name="link" placeholder="https://github.com/your-username/repo">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="technologies">Technologies (comma separated)</label>
+                        <input type="text" id="technologies" name="technologies" placeholder="Node.js, Express, MongoDB, React">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block">Save Project to Database</button>
+                    <div id="project-form-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript (ES6+), React.js, Responsive Design</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Backend</h3>
+                    <p>Node.js, Express.js, REST APIs, Authentication, Middleware</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Database</h3>
+                    <p>MongoDB, Mongoose, PostgreSQL, MySQL Schema Design</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Deployment & Tools</h3>
+                    <p>Vercel, Render, Heroku, Git, GitHub, Postman, Environment Config</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Interested in working together or exploring the live backend?</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="4" required></textarea>
+                <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Full-Stack Personal Portfolio. Powered by Node.js, Express, and MongoDB.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
